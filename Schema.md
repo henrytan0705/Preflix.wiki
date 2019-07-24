@@ -7,3 +7,19 @@
 | session_token   | string    | not null, unique, indexed |
 | created_at      | datetime  | not null                  |
 | created_at      | datetime  | not null                  |
+
+## Video
+| column name      | data type | details                   |   |
+|------------------|-----------|---------------------------|---|
+| id               | integer   | not null, pimary key      |   |
+| title            | string    | not null, unique, indexed |   |
+| description      | text      | not null                  |   |
+| director         | string    | not null, indexed         |   |
+| cast             | string    | not null                  |   |
+| match_percentage | string    | not null                  |   |
+| year             | string    | not null                  |   |
+| maturity_rating  | string    | not null                  |   |
+| show_type        | string    | not null                  |   |
+| genres           | string    | not null                  |   |
+| created_at       | datetime  | not null                  |   |
+| updated_at       | datetime  | not null                  |   |
