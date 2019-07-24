@@ -22,6 +22,7 @@
 | show_type        | string    | not null                  |   
 | genres           | text      | not null                  |   
 | duration         | integer   | not null                  |
+| on_user_list     | boolean   | not null                  | 
 | genre_id         | integer   | not null, unique, indexed |   
 | created_at       | datetime  | not null                  |   
 | updated_at       | datetime  | not null                  | 
