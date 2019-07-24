@@ -31,7 +31,7 @@
 | column name | data type | details                   |   
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, pimary key      |   
-| genre       | integer   | not null, unique, indexed |  
+| genre       | integer   | not null, indexed         |  
 | movie_id    | integer   | not null, unique, indexed |    
 | created_at  | datetime  | not null                  |   
 | updated_at  | datetime  | not null                  |   
