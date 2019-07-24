@@ -23,7 +23,7 @@
 | genres           | text      | not null                  |   
 | duration         | integer   | not null                  |
 | on_user_list     | boolean   | not null                  | 
-| genre_id         | integer   | not null, unique, indexed |   
+| genre_id         | integer   | not null,         indexed |   
 | created_at       | datetime  | not null                  |   
 | updated_at       | datetime  | not null                  | 
 * show_type - video can be a movie or a show with a series
