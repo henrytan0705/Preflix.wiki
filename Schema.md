@@ -21,7 +21,8 @@
 | maturity_rating  | string    | not null                  |   
 | show_type        | string    | not null                  |   
 | genres           | text      | not null                  |   
-| duration         | integer   | not null                  |  
+| duration         | integer   | not null                  |
+| genre_id         | integer   | not null, unique, indexed |   
 | created_at       | datetime  | not null                  |   
 | updated_at       | datetime  | not null                  | 
 * show_type - video can be a movie or a show with a series
@@ -32,7 +33,7 @@
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, pimary key      |   
 | genre       | integer   | not null, indexed         |  
-| movie_id    | integer   | not null, unique, indexed |    
+| movie_id    | integer   | not null, indexed         |    
 | created_at  | datetime  | not null                  |   
 | updated_at  | datetime  | not null                  |   
 
