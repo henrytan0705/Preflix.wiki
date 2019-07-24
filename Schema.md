@@ -23,3 +23,11 @@
 | genres           | string    | not null                  |   |
 | created_at       | datetime  | not null                  |   |
 | updated_at       | datetime  | not null                  |   |
+
+## List
+| column name | data type | details                   |   |
+|-------------|-----------|---------------------------|---|
+| id          | integer   | not null, pimary key      |   |
+| video_id    | string    | not null, unique, indexed |   |
+| created_at  | text      | not null                  |   |
+| updated_at  | string    | not null                  |   |
