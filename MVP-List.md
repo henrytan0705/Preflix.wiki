@@ -28,6 +28,5 @@ Preflix, a Netflix clone, is a streaming service that allows customers to watch 
 ### 6. MyList (CRUD) (8/7/19 - 2 Days)
 * User can add/remove videos to/from their list
 * Contains and displays all videos that user has added to their list
-* 
 
 ### 7. Production README (8/8/19 - 1 Day)
