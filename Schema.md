@@ -24,6 +24,8 @@
 | duration         | integer   | not null                  |  
 | created_at       | datetime  | not null                  |   
 | updated_at       | datetime  | not null                  | 
+* show_type - video can be a movie or a show with a series
+
 
 ## Lists
 | column name | data type | details                   |   
