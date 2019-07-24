@@ -21,6 +21,7 @@
 | maturity_rating  | string    | not null                  |   |
 | show_type        | string    | not null                  |   |
 | genres           | string    | not null                  |   |
+| duration         | integer   | not null                  |   |
 | created_at       | datetime  | not null                  |   |
 | updated_at       | datetime  | not null                  |   |
 
