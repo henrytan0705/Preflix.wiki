@@ -4,12 +4,12 @@ Preflix, a Netflix clone, is a streaming service that allows customers to watch 
 
 ### 1. Hosting on Heroku (7/30/19 - 1 Day)
 
-### 2. New account creation, login, and guest/demo login (7/31/19 - 2 Days)
+### 2. New account creation, login, and guest/demo login (7/31/19 - 1.5 Days)
 * Users can sign up, sign in, sign out
 * Demo login for user to try out the site
 * Only allow logged in user to be able to access videos
 
-### 3. Display Videos (8/2/19 - 2 Days)
+### 3. Display Videos (8/2/19 - 2.5 Days)
 * Only logged in user can see videos available
 * Videos display a preview when hovered over
 * Video description opens up when clicked on and starts playing preview
