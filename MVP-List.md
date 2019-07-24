@@ -15,18 +15,18 @@ Preflix, a Netflix clone, is a streaming service that allows customers to watch 
 * Video description opens up when clicked on and starts playing preview
 * Video opens up on larger screen and begins playing when play button is clicked
 
-### 4. Genres (8/3/19 - 2 Days)
+### 4. Genres (8/4/19 - 2 Days)
 * Have drop down menu displaying genre choices
 * Have movies filter out according to genre chosen
 
-### 5. Search (8/5/19 - 2 Days)
+### 5. Search (8/6/19 - 2 Days)
 * Shows suggestions will start to appear as characters are inputted into the search box
 * Shows containing information related to the search box input will be displayed
 * Search results start to appear once a valid character is inputted into the search box without pressing enter
 * User can search by show title, actor name, director name and genre
 
-### 6. MyList (CRUD) (8/7/19 - 2 Days)
+### 6. MyList (CRUD) (8/8/19 - 2 Days)
 * User can add/remove videos to/from their list
 * Contains and displays all videos that user has added to their list
 
-### 7. Production README (8/8/19 - 1 Day)
+### 7. Production README (8/9/19 - 1 Day)
