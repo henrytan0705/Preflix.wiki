@@ -28,6 +28,7 @@
 | column name | data type | details                   |   |
 |-------------|-----------|---------------------------|---|
 | id          | integer   | not null, pimary key      |   |
-| video_id    | string    | not null, unique, indexed |   |
-| created_at  | text      | not null                  |   |
-| updated_at  | string    | not null                  |   |
+| user_id     | integer   | not null, unique, indexed |   |
+| video_id    | integer   | not null, unique, indexed |   |
+| created_at  | datetime  | not null                  |   |
+| updated_at  | datetime  | not null                  |   |
