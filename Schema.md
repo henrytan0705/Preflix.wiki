@@ -8,7 +8,7 @@
 | created_at      | datetime  | not null                  |
 | created_at      | datetime  | not null                  |
 
-## Video
+## Videos
 | column name      | data type | details                   |   |
 |------------------|-----------|---------------------------|---|
 | id               | integer   | not null, pimary key      |   |
@@ -24,11 +24,18 @@
 | created_at       | datetime  | not null                  |   |
 | updated_at       | datetime  | not null                  |   |
 
-## List
+## Lists
 | column name | data type | details                   |   |
 |-------------|-----------|---------------------------|---|
 | id          | integer   | not null, pimary key      |   |
 | user_id     | integer   | not null, unique, indexed |   |
+| created_at  | datetime  | not null                  |   |
+| updated_at  | datetime  | not null                  |   |
+
+## MyLists
+| column name | data type | details                   |   |
+|-------------|-----------|---------------------------|---|
+| id          | integer   | not null, pimary key      |   |
 | video_id    | integer   | not null, unique, indexed |   |
 | created_at  | datetime  | not null                  |   |
 | updated_at  | datetime  | not null                  |   |
