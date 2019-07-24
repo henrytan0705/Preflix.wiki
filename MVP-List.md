@@ -8,12 +8,14 @@ Preflix, a Netflix clone, is a streaming service that allows customers to watch 
 * Users can sign up, sign in, sign out
 * Demo login for user to try out the site
 * Only allow logged in user to be able to access videos
+* Style 
 
 ### 3. Display Videos (8/2/19 - 2.5 Days)
 * Only logged in user can see videos available
 * Videos display a preview when hovered over
 * Video description opens up when clicked on and starts playing preview
 * Video opens up on larger screen and begins playing when play button is clicked
+* Style 
 
 ### 4. Genres (8/4/19 - 2 Days)
 * Have drop down menu displaying genre choices
