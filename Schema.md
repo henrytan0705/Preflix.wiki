@@ -24,7 +24,6 @@
 | duration         | integer   | not null                  |  
 | created_at       | datetime  | not null                  |   
 | updated_at       | datetime  | not null                  | 
-| video_length     | integer   | not null                  |
 
 ## Lists
 | column name | data type | details                   |   
