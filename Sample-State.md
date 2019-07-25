@@ -1,3 +1,4 @@
+<pre>
 {
     entities: {
         users: {
@@ -110,3 +111,5 @@
         session: { currentUserId: 5 }
     }
 }
+
+</pre>
