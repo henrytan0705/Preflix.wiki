@@ -5,11 +5,10 @@
 
 ### Users 
 * GET /api/users -
- 
 * POST /api/users - 
 
 ### Session 
-* POST 
-* DELETE
+* POST /api/session -
+* DELETE /api/session -
 
 ### 
