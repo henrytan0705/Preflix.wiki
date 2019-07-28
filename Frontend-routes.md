@@ -5,7 +5,7 @@
        * (Main Component)
        * Footer
 
-### Components rendered according to route paths 
+### Components rendered according to route
 * /
     * Splash 
 
