@@ -7,10 +7,6 @@
                 id: 1,
                 email: henrytan@gmail.com
             },
-            2: {
-                id: 2
-                email: sampleuser@gmail.com
-            }
         },
 
         videos: {
@@ -40,11 +36,6 @@
                 user_id: 1,
                 video_id: [1,2]
             },
-            2: {
-                id: 2,
-                user_id: 2,
-                video_id: [3]
-            }
         },
 
         ui: {
