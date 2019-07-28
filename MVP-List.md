@@ -17,7 +17,7 @@ Preflix, a Netflix clone, is a streaming service that allows customers to watch 
 * Video opens up on larger screen and begins playing when play button is clicked
 * Style after implemented
 
-### 4. Genres (Expected Completion: 8/5/19 - 2 Days)
+### 4. Genres (8/5/19 - 2 Days)
 * Have drop down menu displaying genre choices
 * Have movies filter out according to genre chosen
 
