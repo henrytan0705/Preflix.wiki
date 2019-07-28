@@ -18,8 +18,6 @@
 | duration         | string    | not null                  |  
 | created_at       | datetime  | not null                  |   
 | updated_at       | datetime  | not null                  | 
-* show_type - video can be a movie or a show with a series
-
 
 ## Video Genre
 | column name | data type | details                   |   
@@ -29,6 +27,7 @@
 | movie_id    | integer   | not null, indexed         |    
 | created_at  | datetime  | not null                  |   
 | updated_at  | datetime  | not null                  |   
+* A video has a many to many relationship to genres
 
 ## MyLists
 | column name | data type | details                   |   
@@ -38,3 +37,4 @@
 | video_id    | integer   | not null, unique, indexed |  
 | created_at  | datetime  | not null                  |   
 | updated_at  | datetime  | not null                  |   
+* A user has a many to many relationship to videos on their list
