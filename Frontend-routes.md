@@ -22,12 +22,14 @@
             * VideoIndexItem
 
 * /browse/my-list
-    * VideoIndex
-        * VideoIndexItem
+    * VideoSection
+        * VideoIndex
+            * VideoIndexItem
 
 * /watch
     * VideoPlayer
 
 * /search
-    * VideoIndex
-        * VideoIndexItem
+    * VideoSection
+        * VideoIndex
+            * VideoIndexItem
