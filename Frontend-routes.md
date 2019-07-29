@@ -17,8 +17,9 @@
 
 * /browse 
     * VideoDisplay
-    * VideoIndex
-        * VideoIndexItem
+    * VideoSection
+        * VideoIndex
+            * VideoIndexItem
 
 * /browse/my-list
     * VideoIndex
