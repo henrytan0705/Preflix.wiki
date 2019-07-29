@@ -33,7 +33,7 @@
 | column name | data type | details                   |   
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, pimary key      |
-| user_id     | integer   | not null, unique, indexed |    
+| user_id     | integer   | not null, indexed         |    
 | video_id    | integer   | not null, unique, indexed |  
 | created_at  | datetime  | not null                  |   
 | updated_at  | datetime  | not null                  |   
