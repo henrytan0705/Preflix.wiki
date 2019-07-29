@@ -1,11 +1,11 @@
-### Component Format 
+Component Format 
 * Root
     * App
        * Navbar
        * (Main Component)
        * Footer
 
-### Components rendered according to route
+Components rendered according to route
 * /
     * Splash 
 
