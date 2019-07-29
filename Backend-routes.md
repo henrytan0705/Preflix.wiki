@@ -17,4 +17,4 @@
 
 $$$ List
 * GET /api/list/vid - retrieve user's list
-* DELETE /api/list/
+* DELETE /api/list - delete user's list
