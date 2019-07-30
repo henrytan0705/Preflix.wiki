@@ -36,9 +36,8 @@
             login: ["Incorrect username/password combination"],
             signUpForm: ["Password must be at least 7 characters long"]
         },
-
-        session: { currentUserId: 1 }
     }
+        session: { currentUserId: 1 }
 }
 
 </pre>
