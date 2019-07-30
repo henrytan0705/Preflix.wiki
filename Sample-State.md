@@ -6,7 +6,7 @@
             1: {
                 id: 1,
                 email: henrytan@gmail.com,
-                users_list:[1,2]
+                user_list:[1,2]
             },
         },
 
