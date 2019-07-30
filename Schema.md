@@ -26,7 +26,8 @@
 | movie_id    | integer   | not null, indexed         |    
 | created_at  | datetime  | not null                  |   
 | updated_at  | datetime  | not null                  |   
-* A video has a many to many relationship to genres
+* A movie has many genres
+* A genre belongs to many movies
 
 ## MyLists
 | column name | data type | details                   |   
@@ -36,4 +37,5 @@
 | video_id    | integer   | not null, unique, indexed |  
 | created_at  | datetime  | not null                  |   
 | updated_at  | datetime  | not null                  |   
-* A user has a many to many relationship to videos on their list
+* A user's list has many videos on
+* A video belong's to many lists
