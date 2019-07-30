@@ -22,12 +22,12 @@
 | column name | data type | details                   |   
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, pimary key      |   
-| video_genre_id    | integer   | not null, indexed         |  
+| video_genre_id | integer   | not null, indexed         |  
 | movie_id    | integer   | not null, indexed         |    
 | created_at  | datetime  | not null                  |   
 | updated_at  | datetime  | not null                  |   
 * A movie has many genres
-* A video_genre belongs to many movies
+* A video_genre belongs to a movie
 
 ## MyLists
 | column name | data type | details                   |   
@@ -37,5 +37,5 @@
 | video_id    | integer   | not null, unique, indexed |  
 | created_at  | datetime  | not null                  |   
 | updated_at  | datetime  | not null                  |   
-* A user's list has many videos on
-* A video belong's to many lists
+* A user's list has many videos
+* A video belong's to a list
