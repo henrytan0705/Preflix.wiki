@@ -15,7 +15,6 @@
 | title            | string    | not null, unique, indexed |   
 | description      | text      | not null                  |  
 | year             | string    | not null                  |      
-| duration         | string    | not null                  |  
 | created_at       | datetime  | not null                  |   
 | updated_at       | datetime  | not null                  | 
 
