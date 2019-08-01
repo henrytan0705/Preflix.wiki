@@ -1,5 +1,5 @@
 * [MVP List](https://github.com/henrytan0705/henflix/wiki/MVP-List)
 * [Schema](https://github.com/henrytan0705/henflix/wiki/Schema)
 * [Sample State](https://github.com/henrytan0705/henflix/wiki/Sample-State)
-* [Frontend Routes](https://github.com/henrytan0705/henflix/wiki/Frontend-routes-and-components)
+* [Frontend Routes](https://github.com/henrytan0705/henflix/wiki/Frontend-routes)
 * [Backend Routes](https://github.com/henrytan0705/henflix/wiki/Backend-routes)
