@@ -20,7 +20,7 @@
 | updated_at       | datetime  | not null                  | 
 * A movie belongs to a genre
 
-## Genre
+## Genres
 | column name | data type | details                   |   
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, pimary key      |   
