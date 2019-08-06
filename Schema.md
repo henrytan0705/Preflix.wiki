@@ -27,7 +27,7 @@
 | created_at  | datetime  | not null                  |   
 | updated_at  | datetime  | not null                  |   
 
-## Genre (Joins table)
+## VideoGenres (Joins table)
 | column name | data type | details                   |   
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, pimary key      |   
