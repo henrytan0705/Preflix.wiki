@@ -18,6 +18,7 @@
 | genre_id         | string    | not null                  |      
 | created_at       | datetime  | not null                  |   
 | updated_at       | datetime  | not null                  | 
+* A movie belongs to a genre
 
 ## Genre
 | column name | data type | details                   |   
@@ -31,7 +32,7 @@
 | column name | data type | details                   |   
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, pimary key      |   
-| video_genre_id | integer   | not null, indexed         |  
+| video_genre_id | integer   | not null, indexed      |  
 | movie_id    | integer   | not null, indexed         |    
 | created_at  | datetime  | not null                  |   
 | updated_at  | datetime  | not null                  |   
