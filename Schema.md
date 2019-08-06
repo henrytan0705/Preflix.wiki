@@ -23,12 +23,20 @@
 | column name | data type | details                   |   
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, pimary key      |   
+| genre       | string    | not null                  |    
+| created_at  | datetime  | not null                  |   
+| updated_at  | datetime  | not null                  |   
+
+## Genre (Joins table)
+| column name | data type | details                   |   
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, pimary key      |   
 | video_genre_id | integer   | not null, indexed         |  
 | movie_id    | integer   | not null, indexed         |    
 | created_at  | datetime  | not null                  |   
 | updated_at  | datetime  | not null                  |   
-* A movie has many genres
-* A video_genre belongs to a movie
+* A movie belongs to a genre
+* A genre has many movies
 
 ## MyLists
 | column name | data type | details                   |   
